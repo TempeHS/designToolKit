@@ -11,15 +11,23 @@
 }
 }
 
+/* Bootstrap rows are 30px wider than the unpadded container above */
+@media (max-width: 991px) {
+.container > .row {
+    margin-left:0;
+    margin-right:0;
+}
+}
+
 .addPadding {padding:15px 0}
 
-li h5 {
+li h3 {
   font-size: 1.4em;
 }
 
 ol li,
 h1,
-p, h5, h5 a {font-weight:300
+p, h3, h3 a {font-weight:300
 }
 
 em {display:block; /*animation: blinker 1s linear infinite;*/}
@@ -37,4 +45,12 @@ a:hover {color:#303030}
     opacity: 0.75;
 	 color:#800000;
   }
+}
+
+/* Visible keyboard focus: Bootstrap removes it from buttons */
+a:focus-visible,
+button:focus-visible,
+button.btn-link:focus-visible {
+  outline: 3px solid #0b57d0 !important;
+  outline-offset: 2px;
 }
