@@ -1,0 +1,28 @@
+name: Link and accessibility tests
+on:
+  push:
+    branches: [master]
+  pull_request:
+  schedule:
+    - cron: "0 20 * * 0" # Monday morning, Sydney time
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: [links, a11y]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - if: matrix.suite == 'a11y'
+        run: npx playwright install --with-deps chromium
+      - run: npm run test:${{ matrix.suite }}

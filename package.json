@@ -1,0 +1,15 @@
+{
+  "name": "design-toolkit-tests",
+  "private": true,
+  "description": "Link and accessibility tests for the TempeHS Design Toolkit",
+  "scripts": {
+    "test": "playwright test",
+    "test:links": "playwright test --project=links",
+    "test:a11y": "playwright test --project=desktop --project=phone",
+    "build:link-check": "node scripts/build-link-check.js"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0"
+  }
+}
