@@ -13,50 +13,59 @@ async function scan(page) {
 const noSidewaysScroll = async (page) =>
   expect.soft(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), 'page scrolls sideways').toBeLessThanOrEqual(0);
 
-async function openToolkit(page) {
-  await page.goto('index.html');
-  // Without Bootstrap the sections never hide or open and the results would mean nothing.
-  expect(await page.evaluate(() => typeof window.jQuery?.fn.collapse)).toBe('function');
-  await expect(page.locator('.collapse').first()).toBeHidden();
-  return page.locator('#accordionExample button[data-toggle="collapse"]');
+async function openToolkit(page, hash = '') {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto(`index.html${hash}`);
+  const summaries = page.locator('details.accordion-item > summary');
+  // Without Bootstrap's CSS (for example a failed integrity check) the results would mean nothing.
+  await expect(summaries.first()).toHaveCSS('display', 'flex');
+  return summaries;
 }
 
 test('toolkit passes with every section closed', async ({ page }) => {
   await openToolkit(page);
+  await expect(page.locator('details.accordion-item[open]')).toHaveCount(0);
   await scan(page);
   await noSidewaysScroll(page);
 });
 
 test('toolkit passes with each section open, using only the keyboard', async ({ page }) => {
   test.setTimeout(5 * 60 * 1000);
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  const buttons = await openToolkit(page);
-  const count = await buttons.count();
+  const summaries = await openToolkit(page);
+  const count = await summaries.count();
   expect(count).toBeGreaterThan(15);
+  const names = await page.locator('details.accordion-item').evaluateAll((ds) => [...new Set(ds.map((d) => d.getAttribute('name')))]);
+  expect(names, 'every section shares one name, so one opens at a time').toEqual(['toolkit']);
   for (let i = 0; i < count; i++) {
-    const button = buttons.nth(i);
-    const name = (await button.innerText()).trim();
+    const summary = summaries.nth(i);
+    const section = page.locator('details.accordion-item').nth(i);
+    const name = (await summary.innerText()).trim();
     await test.step(name, async () => {
-      await expect(button).toHaveAttribute('aria-expanded', 'false');
-      const id = await button.getAttribute('aria-controls');
-      expect(`#${id}`).toBe(await button.getAttribute('data-target'));
-      const panel = page.locator(`[id="${id}"]`);
-      await expect(panel).toHaveCount(1);
-      await button.focus();
+      await summary.focus();
       await page.keyboard.press('Enter');
-      await expect(button).toHaveAttribute('aria-expanded', 'true');
-      await expect(panel).toHaveClass(/\bcollapse show\b/);
-      await expect(page.locator('.collapsing')).toHaveCount(0);
-      expect.soft((await panel.innerText()).trim(), `${name} is empty`).not.toBe('');
+      await expect(section).toHaveAttribute('open', '');
+      await expect(page.locator('details.accordion-item[open]'), 'only one section open').toHaveCount(1);
+      await expect(summary).toBeInViewport();
+      expect(page.url()).toMatch(new RegExp(`#${await section.getAttribute('id')}$`));
+      expect.soft((await section.locator('.accordion-body').innerText()).trim(), `${name} is empty`).not.toBe('');
       await scan(page);
       await noSidewaysScroll(page);
     });
   }
+  await summaries.last().focus();
+  await page.keyboard.press('Space');
+  await expect(page.locator('details.accordion-item[open]')).toHaveCount(0);
+});
+
+test('a link to a section opens it', async ({ page }) => {
+  await openToolkit(page, '#colour');
+  await expect(page.locator('#colour')).toHaveAttribute('open', '');
+  await expect(page.locator('#colour > summary')).toBeInViewport();
 });
 
 test('keyboard focus is always visible', async ({ page }) => {
-  const buttons = await openToolkit(page);
-  const total = (await buttons.count()) + 3; // two "Start here" links and "More Tools"
+  const summaries = await openToolkit(page);
+  const total = (await summaries.count()) + 3; // two "Start here" links and "More Tools"
   const hidden = [];
   for (let i = 0; i < total; i++) {
     await page.keyboard.press('Tab');
@@ -65,7 +74,7 @@ test('keyboard focus is always visible', async ({ page }) => {
       const c = getComputedStyle(e);
       return { text: e.innerText, tag: e.tagName, ok: c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 2 };
     });
-    expect(['A', 'BUTTON']).toContain(f.tag);
+    expect(['A', 'SUMMARY']).toContain(f.tag);
     if (!f.ok) hidden.push(f.text);
   }
   expect(hidden).toEqual([]);

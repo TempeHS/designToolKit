@@ -5,21 +5,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-<!-- Bootstrap CSS -->
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+<!-- Bootstrap CSS: v6 alpha, pinned with an integrity hash -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 <link rel="stylesheet" href="style.css">
 <title>TempeHS-Devs Design Toolkit</title>
 	<link rel="shortcut icon" href="logo.png" />
-<style>
-img {width:150px;max-width:100%;margin:0 auto;}
-</style>
 
 </head>
 <body>
 <div class="container text-center">
 <header class="row">
 <div class="col-3">
-<img src="logo.png" alt="Tempe High School Designers &amp; Developers logo">
+<img class="logo" src="logo.png" alt="Tempe High School Designers &amp; Developers logo">
 </div>
 <div class="col-9">
 <h1>TempeHS-Devs Design Toolkit</h1>
@@ -29,19 +26,12 @@ img {width:150px;max-width:100%;margin:0 auto;}
 <main class="row">
 <div class="col-12">
 <p><strong>Start here:</strong> <a href="https://tempehs.github.io/Learn-Software-Tools/" target="_blank">Learn Software Tools</a> has diagrams, Gantt charts, pseudocode, Python, SQL, web and more, all running in your browser. <a href="https://www.stagetype.com/" target="_blank">StageType</a> is for scripts, shot plans and storyboards.</p>
-<div class="accordion" id="accordionExample">
-<div class="card">
-<div class="card-header" id="headingLST">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseLST" aria-expanded="false" aria-controls="collapseLST">
-Learn Software Tools (runs in your browser)
-</button>
-</h2>
-</div>
-<div id="collapseLST" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
+<div class="accordion accordion-gap">
+<details class="accordion-item" name="toolkit" id="learn-software-tools">
+<summary class="accordion-header"><h2>Learn Software Tools (runs in your browser)</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
 <p>Free, no install, and your work stays in your browser unless you save it to Google Drive. Open the <a href="https://tempehs.github.io/Learn-Software-Tools/" target="_blank">Learn Software Tools home page</a> to see them all.</p>
-<ul class="list-group">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://tempehs.github.io/Learn-Software-Tools/pseudocode/" target="_blank">Pseudocode</a></h3>
 <p>Plan algorithms in structured pseudocode with highlighting and snippets.</p>
@@ -104,19 +94,11 @@ Learn Software Tools (runs in your browser)
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingHalf">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseHalf" aria-expanded="false" aria-controls="collapseHalf">
-Adobe, Microsoft, Google, GitHub, Canva &amp; Autodesk
-</button>
-</h2>
-</div>
-<div id="collapseHalf" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="adobe-microsoft-google-github-canva-and-autodesk">
+<summary class="accordion-header"><h2>Adobe, Microsoft, Google, GitHub, Canva &amp; Autodesk</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3>Adobe Software at home</h3>
 <ol>
@@ -197,19 +179,11 @@ Adobe, Microsoft, Google, GitHub, Canva &amp; Autodesk
 </li>	
 </ul>
 </div>
-</div>
-</div>		
-<div class="card">
-<div class="card-header" id="headingOne">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
-Project Management
-</button>
-</h2>
-</div>
-<div id="collapseOne" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="project-management">
+<summary class="accordion-header"><h2>Project Management</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://keep.google.com" target="_blank">Google Keep</a></h3>
 <p>A simple to do list tool synced to Google Account.</p>
@@ -221,19 +195,11 @@ Project Management
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingTwenty">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwenty" aria-expanded="false" aria-controls="collapseTwenty">
-Cybersecurity Tools
-</button>
-</h2>
-</div>
-<div id="collapseTwenty" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="cybersecurity-tools">
+<summary class="accordion-header"><h2>Cybersecurity Tools</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.hacksplaining.com/" target="_blank">Secuity training for developers</a></h3>
 <p>Gain a better understanding and hacking approaches and prevention strategies.</p>
@@ -284,19 +250,11 @@ Cybersecurity Tools
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingTwo">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-Colour
-</button>
-</h2>
-</div>
-<div id="collapseTwo" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="colour">
+<summary class="accordion-header"><h2>Colour</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://color.adobe.com/create/color-wheel" target="_blank">Adobe Colour</a></h3>
 <p>A powerful colour palette tool that integrates with all Adobe CC applications. Note: you need to sign in with your Adobe ID.</p>  
@@ -323,19 +281,11 @@ Colour
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingThree">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-Image & Iconography
-</button>
-</h2>
-</div>
-<div id="collapseThree" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="image-and-iconography">
+<summary class="accordion-header"><h2>Image & Iconography</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://segdeha.com/experiments/aspect_ratio/" target="_blank">Aspect ratio calculator</a></h3>
 <p>Simple calculator for resizing images without losing the aspect ration.</p>
@@ -377,21 +327,13 @@ Image & Iconography
 <h3><a href="Ruler.exe" target="download">Pixel Ruler</a></h3>
 <p>A simple local *.exe file that allows you to measure objects on your screen.</p>
 </li>
-</ul>	
+</ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingFour">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-Typography
-</button>
-</h2>
-</div>
-<div id="collapseFour" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="typography">
+<summary class="accordion-header"><h2>Typography</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://fonts.google.com" target="_blank">Google Fonts</a></h3>
 <p>Comprehensive repository and CDN of fonts and web fonts.</p>
@@ -406,19 +348,11 @@ Typography
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingFive">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-Document and Page Layout
-</button>
-</h2>
-</div>
-<div id="collapseFive" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="document-and-page-layout">
+<summary class="accordion-header"><h2>Document and Page Layout</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.canva.com/" target="_blank">Canva</a></h3>
 <p>Use Canva’s drag-and-drop feature and professional layouts to design consistently stunning graphics and documents. Or <a href="https://www.marq.com/" target="_blank">Marq (formerly Lucidpress)</a> is another alternative with the same features.</p>
@@ -462,19 +396,11 @@ Document and Page Layout
 </li>	  
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingSix">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-CSS
-</button>
-</h2>
-</div>
-<div id="collapseSix" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="css">
+<summary class="accordion-header"><h2>CSS</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://css-tricks.com/examples/hrs/" target="_blank">Simple Styles for &#60;HR&#62's</a></h3>
 <p>A list of simple &#60;HR&#62; tag style examples</p>
@@ -517,19 +443,11 @@ CSS
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingNine">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
-HTML
-</button>
-</h2>
-</div>
-<div id="collapseNine" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="html">
+<summary class="accordion-header"><h2>HTML</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.cssportal.com/css-menu-generator/" target="_blank">CSS3 Menuganerator</a></h3>
 <p>Generate a simple pure HTML & CSS3 Menu. Note these menus are not responsive.</p>
@@ -586,19 +504,11 @@ HTML
 </li>
 </ul>
 </div>
-</div>
-</div>		
-<div class="card">
-<div class="card-header" id="headingTwelve">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwelve" aria-expanded="false" aria-controls="collapseTwelve">
-Hosting & DNS
-</button>
-</h2>
-</div>
-<div id="collapseTwelve" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="hosting-and-dns">
+<summary class="accordion-header"><h2>Hosting & DNS</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://github.com/" target="_blank">Github</a></h3>
 <p>A simple GIT Repository, with inbuilt web hosting from a repository <a href="https://pages.github.com/" target="_blank">read more about GitHub Pages</a>.</p>
@@ -635,19 +545,11 @@ Hosting & DNS
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingSeven">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-3D Design
-</button>
-</h2>
-</div>
-<div id="collapseSeven" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="3d-design">
+<summary class="accordion-header"><h2>3D Design</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.tinkercad.com/" target="_blank">Tinker CAD</a></h3>
 <p>A free web-based 3D CAD application.</p>
@@ -680,19 +582,11 @@ Hosting & DNS
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingEight">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-Storyboarding & Script Writing
-</button>
-</h2>
-</div>
-<div id="collapseEight" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="storyboarding-and-script-writing">
+<summary class="accordion-header"><h2>Storyboarding & Script Writing</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.stagetype.com/" target="_blank">StageType</a></h3>
 <em>Recommended!</em>
@@ -704,19 +598,11 @@ Storyboarding & Script Writing
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingEighthalf">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseEighthalf" aria-expanded="false" aria-controls="collapseEighthalf">
-Graphical Projections
-</button>
-</h2>
-</div>
-<div id="collapseEighthalf" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="graphical-projections">
+<summary class="accordion-header"><h2>Graphical Projections</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://tempehs.github.io/Learn-Software-Tools/diagrams/" target="_blank">Learn Software Tools: Diagrams</a></h3>
 <em>Recommended!</em>
@@ -739,19 +625,11 @@ Graphical Projections
 </li>
 </ul>
 </div>
-</div>
-</div>	
-<div class="card">
-<div class="card-header" id="headingTen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
-Accessibility Tools
-</button>
-</h2>
-</div>
-<div id="collapseTen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="accessibility-tools">
+<summary class="accordion-header"><h2>Accessibility Tools</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.visionaustralia.org/business-consulting/digital-access/resources/colour-contrast-analyser" target="_blank">Desktop Colour Contrast Analyser</a></h3>
 <p>A desktop (requires install) colour contrast analyser to help you design accessible graphics.</p>
@@ -775,19 +653,11 @@ Accessibility Tools
 </li>	
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingEleven">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseEleven" aria-expanded="false" aria-controls="collapseEleven">
-Music and Sound
-</button>
-</h2>
-</div>
-<div id="collapseEleven" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="music-and-sound">
+<summary class="accordion-header"><h2>Music and Sound</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.bandlab.com/" target="_blank">BandLab</a></h3>
 <p>A free online music studio for recording, mixing and collaborating with others. You need an account.</p>
@@ -813,19 +683,11 @@ Music and Sound
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingThirteen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseThirteen" aria-expanded="false" aria-controls="collapseThirteen">
-Coding/Programming
-</button>
-</h2>
-</div>
-<div id="collapseThirteen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="coding-programming">
+<summary class="accordion-header"><h2>Coding/Programming</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.arduino.cc/" target="_blank">Arduino</a></h3>
 <p>Create working prototypes connecting the physical world to the digital world using the Arduino microcontroller and IDE.</p>
@@ -888,19 +750,11 @@ Coding/Programming
 </li>
 </ul>
 </div>
-</div>
-</div>		
-<div class="card">
-<div class="card-header" id="headingFourteen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFourteen" aria-expanded="false" aria-controls="collapseFourteen">
-Game and VR Design
-</button>
-</h2>
-</div>
-<div id="collapseFourteen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="game-and-vr-design">
+<summary class="accordion-header"><h2>Game and VR Design</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://unity.com/" target="_blank">Unity</a></h3>
 <p>Unity is a real-time 3D (RT3D) development platform, providing tools to create rich, interactive 2D, 3D, VR and AR experiences.</p>
@@ -946,19 +800,11 @@ Game and VR Design
 </li>
 </ul>
 </div>
-</div>
-</div>			
-<div class="card">
-<div class="card-header" id="headingFithteen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFithteen" aria-expanded="false" aria-controls="collapseFithteen">
-Photography
-</button>
-</h2>
-</div>
-<div id="collapseFithteen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="photography">
+<summary class="accordion-header"><h2>Photography</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="http://photography.bastardsbook.com/" target="_blank">The Bastards Book of Photography</a></h3>
 <p>An open-source guide to working with light for photographers.</p>
@@ -982,19 +828,11 @@ Photography
 </li>
 </ul>
 </div>
-</div>
-</div>	
-<div class="card">
-<div class="card-header" id="headingsixteen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapsesixteen" aria-expanded="false" aria-controls="collapsesixteen">
-Videography
-</button>
-</h2>
-</div>
-<div id="collapsesixteen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="videography">
+<summary class="accordion-header"><h2>Videography</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://boords.com/blog/16-types-of-camera-shots-and-angles-with-gifs" target="_blank">Camera shots/angles/moves</a></h3>
 <p>An detailed summary with visuals explaining the different camera shots, angle and moves.</p>
@@ -1014,19 +852,11 @@ Videography
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingSeventeen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseSeventeen" aria-expanded="false" aria-controls="collapseSeventeen">
-Engineering Tools
-</button>
-</h2>
-</div>
-<div id="collapseSeventeen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="engineering-tools">
+<summary class="accordion-header"><h2>Engineering Tools</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3>2D Gear Generation Tools</h3>
 <p><a href="https://geargenerator.com/" target="_blank">Gear Generator</a></p>
@@ -1035,19 +865,11 @@ Engineering Tools
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headingEightenteen">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseEightenteen" aria-expanded="false" aria-controls="collapseEightenteen">
-Animation
-</button>
-</h2>
-</div>
-<div id="collapseEightenteen" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
-<ul class="list-group">
+</details>
+<details class="accordion-item" name="toolkit" id="animation">
+<summary class="accordion-header"><h2>Animation</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
+<ul class="list-group list-group-flush">
 <li class="list-group-item">
 <h3><a href="https://www.stagetype.com/" target="_blank">StageType</a></h3>
 <p>Turn a storyboard into a timed animatic and export it as a GIF or MP4.</p>
@@ -1062,30 +884,21 @@ Animation
 </li>
 </ul>
 </div>
-</div>
-</div>
-<div class="card">
-<div class="card-header" id="headinghalf">
-<h2 class="mb-0">
-<button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapsehalf" aria-expanded="false" aria-controls="collapsehalf">
-Design Process
-</button>
-</h2>
-</div>
-<div id="collapsehalf" class="collapse" data-parent="#accordionExample">
-<div class="card-body">
+</details>
+<details class="accordion-item" name="toolkit" id="design-process">
+<summary class="accordion-header"><h2>Design Process</h2><svg class="accordion-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg></summary>
+<div class="accordion-body">
 <img style="width:100%" src="/designToolKit/TempeHS_Design_Process.png" alt="Tempe High School design process: a repeating cycle of four stages around ongoing evaluation. Full text follows.">
 <h3>The design process in text</h3>
 <p>Work through the four stages in order, evaluating as you go, then repeat to improve the quality of the design.</p>
-<ol class="text-left">
+<ol class="text-start">
 <li>Identifying and defining: identify the need or design opportunity; question and review existing ideas or solutions; develop evaluation criteria.</li>
 <li>Researching and planning: research relevant equipment and processes; develop, test and communicate ideas; develop plans to safely manage production.</li>
 <li>Producing and implementing: apply skills and techniques; manage production; implement and modify solutions.</li>
 <li>Testing and evaluating: evaluate quality and effectiveness against the evaluation criteria; evaluate the design and production process.</li>
 </ol>
 </div>
-</div>
-</div>  
+</details>
 </div>
 </div>
 </main>
@@ -1095,8 +908,6 @@ Design Process
 </div>
 </footer>
 </div>
-<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+<script src="toolkit.js" defer></script>
 </body>
 </html>
