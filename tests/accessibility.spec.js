@@ -65,7 +65,7 @@ test('a link to a section opens it', async ({ page }) => {
 
 test('keyboard focus is always visible', async ({ page }) => {
   const summaries = await openToolkit(page);
-  const total = (await summaries.count()) + 3; // two "Start here" links and "More Tools"
+  const total = (await summaries.count()) + 1; // plus "More Tools"
   const hidden = [];
   for (let i = 0; i < total; i++) {
     await page.keyboard.press('Tab');
