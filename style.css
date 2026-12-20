@@ -2,7 +2,7 @@
 /* Bootstrap 6 puts its CSS in cascade layers, so these rules win without !important. */
 
 .logo {width:150px; max-width:100%; margin:0 auto;}
-header {margin-bottom:1.5rem;} /* space between the logo and the first section */
+header {margin-top:1rem; margin-bottom:1.5rem;} /* space above the logo and before the first section */
 .addPadding {padding:15px 0;}
 
 h1, p, li, h3, h3 a {font-weight:300;}

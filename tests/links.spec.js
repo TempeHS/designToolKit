@@ -32,7 +32,8 @@ function target(url) {
 async function check(url) {
   const to = target(url);
   let result;
-  for (const wait of [0, 2000, 5000]) {
+  // Spread the retries over about a minute, so a short network blip is not reported as a dead link.
+  for (const wait of [0, 5000, 20000, 40000]) {
     await sleep(wait);
     try {
       const res = await fetch(to, { headers: HEADERS, signal: AbortSignal.timeout(30000) });
