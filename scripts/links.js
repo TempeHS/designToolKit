@@ -11,10 +11,10 @@ function readLinks(file = 'index.html') {
   const html = fs.readFileSync(path.join(ROOT, file), 'utf8').replace(/<!--[\s\S]*?-->/g, '');
   const links = [];
   let section = '';
-  const re = /<button[^>]*>([\s\S]*?)<\/button>|<(footer)|<(a|link|script|img)\b[^>]*?\s(?:href|src)="([^"]*)"[^>]*>(?:([\s\S]*?)<\/a>)?/g;
+  const re = /<summary[^>]*>([\s\S]*?)<\/summary>|<(footer)|<(a|link|script|img)\b[^>]*?\s(?:href|src)="([^"]*)"[^>]*>(?:([\s\S]*?)<\/a>)?/g;
   // Anchors need their text; other tags must not swallow the text up to the next </a>.
   for (const m of html.replace(/(<(?:link|script|img)\b[^>]*>)/g, '$1</a>').matchAll(re)) {
-    if (m[1] !== undefined) section = decode(m[1]).trim();
+    if (m[1] !== undefined) section = decode(m[1].replace(/<svg[\s\S]*?<\/svg>|<[^>]+>/g, '')).trim();
     else if (m[2]) section = '';
     else links.push({ tag: m[3], url: decode(m[4]).trim(), text: decode((m[5] || '').replace(/<[^>]+>/g, '')).trim(), section });
   }

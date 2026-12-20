@@ -1,56 +1,19 @@
 @charset "utf-8";
+/* Bootstrap 6 puts its CSS in cascade layers, so these rules win without !important. */
 
-@media (max-width: 991px) {
-.container {
-    max-width: 100vw!important;
-    width:100vw!important;
-    padding-right:0px!important;
-    padding-left:0px!important;
-    margin-right:0px!important;
-    margin-left:0px!important;    
-}
-}
+.logo {width:150px; max-width:100%; margin:0 auto;}
+.addPadding {padding:15px 0;}
 
-/* Bootstrap rows are 30px wider than the unpadded container above */
-@media (max-width: 991px) {
-.container > .row {
-    margin-left:0;
-    margin-right:0;
-}
-}
+h1, p, li, h3, h3 a {font-weight:300;}
+li h3 {font-size:1.4em;}
+em {display:block;}
+a {color:#000; font-weight:500; text-decoration:underline;}
+a:hover {color:#303030;}
+ol li {list-style-position:inside;}
 
-.addPadding {padding:15px 0}
-
-li h3 {
-  font-size: 1.4em;
-}
-
-ol li,
-h1,
-p, h3, h3 a {font-weight:300
-}
-
-em {display:block; /*animation: blinker 1s linear infinite;*/}
-button.btn-link,
-a {color:#000;font-weight:500;text-decoration: underline;}
-
-ol li {list-style-position: inside;}
-
-button.btn-link:hover,
-a:hover {color:#303030}
-
-
-@keyframes blinker {
-  25% {
-    opacity: 0.75;
-	 color:#800000;
-  }
-}
-
-/* Visible keyboard focus: Bootstrap removes it from buttons */
-a:focus-visible,
-button:focus-visible,
-button.btn-link:focus-visible {
-  outline: 3px solid #0b57d0 !important;
-  outline-offset: 2px;
-}
+/* Section headings keep their heading role for screen readers but look like the summary text */
+.accordion-header h2 {margin:0; font-size:1.1rem; font-weight:500;}
+.accordion-header:focus-visible,
+a:focus-visible {outline:3px solid #0b57d0; outline-offset:2px;}
+.accordion-body {padding:0;}
+.accordion-body > p, .accordion-body > h3, .accordion-body > ol, .accordion-body > img {margin:1rem;}
